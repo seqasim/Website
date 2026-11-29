@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Section from "../../components/Section.astro";
+import FaqJsonLd from "../../components/FaqJsonLd.astro";
 import { getCollection, render } from "astro:content";
-import { withBase } from "../../lib/site";
+import { withBase, siteConfig } from "../../lib/site";
 
 export async function getStaticPaths() {
   const entries = await getCollection("research");
@@ -14,12 +15,18 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const pageUrl = `${siteConfig.url}/research/${entry.id}`;
 ---
 
 <BaseLayout
   title={`${entry.data.title} | Qasim Lab`}
   description={entry.data.summary}
+  breadcrumbs={[
+    { name: "Research", url: "/research" },
+    { name: entry.data.title, url: `/research/${entry.id}` },
+  ]}
 >
+  <FaqJsonLd content={entry.body ?? ""} pageUrl={pageUrl} />
   <Section>
     <a
       href={withBase("/research")}

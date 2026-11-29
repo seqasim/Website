@@ -1,4 +1,50 @@
+# Robots.txt for Qasim Lab - https://qasimlab.rutgers.edu
+# We welcome search engines and AI assistants to index our research content.
+
+# Allow all crawlers
 User-agent: *
 Allow: /
 
+# Explicitly allow search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Explicitly allow AI assistant crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
 Sitemap: https://qasimlab.rutgers.edu/sitemap-index.xml
+
+# LLM-readable summary
+# See /llms.txt for a plain-text summary of the lab, principal investigator, and research areas.

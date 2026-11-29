@@ -1,0 +1,73 @@
+---
+/**
+ * JSON-LD ScholarlyArticle structured data for publications.
+ */
+import { siteConfig } from "../lib/site";
+
+interface Publication {
+  data: {
+    title: string;
+    authors: string[];
+    journal: string;
+    year: number;
+    link?: string;
+    tags?: string[];
+  };
+}
+
+interface Props {
+  publications: Publication[];
+}
+
+const { publications } = Astro.props;
+const siteUrl = siteConfig.url;
+
+const schemas = publications.map((pub) => {
+  const doi = pub.data.link?.match(/doi\.org\/(.+)$/)?.[1] ||
+              pub.data.link?.match(/10\.\d+\/[^\s]+/)?.[0];
+  
+  const schema: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    headline: pub.data.title,
+    name: pub.data.title,
+    author: pub.data.authors.map((name) => ({
+      "@type": "Person",
+      name: name.replace(/,$/, "").trim(),
+    })),
+    isPartOf: {
+      "@type": "Periodical",
+      name: pub.data.journal.replace(/\s*\(.*\)$/, "").trim(),
+    },
+    datePublished: pub.data.year.toString(),
+    publisher: {
+      "@type": "Organization",
+      name: pub.data.journal.replace(/\s*\(.*\)$/, "").trim(),
+    },
+  };
+
+  if (pub.data.link) {
+    schema.url = pub.data.link;
+  }
+
+  if (doi) {
+    schema.sameAs = `https://doi.org/${doi.replace(/^https?:\/\/doi\.org\//, "")}`;
+  }
+
+  if (pub.data.tags && pub.data.tags.length > 0) {
+    schema.keywords = pub.data.tags.join(", ");
+  }
+
+  return schema;
+});
+
+const wrappedSchemas = {
+  "@context": "https://schema.org",
+  "@graph": schemas,
+};
+---
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(wrappedSchemas, null, 0)}
+/>

@@ -27,7 +27,9 @@ function getPeopleForGroup(roles: readonly string[], alumni?: boolean) {
 
 <BaseLayout
   title="People | Qasim Lab"
-  description="Meet the researchers at the Qasim Lab — faculty, postdocs, students, and alumni."
+  description="Meet the researchers at the Qasim Lab — faculty, postdocs, students, and alumni studying human memory, intracranial electrophysiology, and computational neuroscience."
+  breadcrumbTitle="People"
+  breadcrumbPath="/people"
 >
   <Section>
     <SectionHeading
@@ -54,6 +56,7 @@ function getPeopleForGroup(roles: readonly string[], alumni?: boolean) {
                   photo={entry.data.photo}
                   photoPosition={entry.data.photoPosition}
                   email={entry.data.email}
+                  href={entry.data.role === "PI" ? "/people/salman-qasim" : undefined}
                 />
               ))}
             </div>

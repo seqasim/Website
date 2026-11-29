@@ -1,0 +1,75 @@
+# Qasim Lab | Rutgers University
+> Using invasive human neurotechnology to understand how emotion, motivation, and internal states shape the neural computations underlying memory.
+
+## Overview
+The Qasim Lab is a cognitive neuroscience research group in the Department of Neurosurgery at Rutgers Robert Wood Johnson Medical School. We use direct brain recordings in human neurosurgical patients to study how the brain encodes, strengthens, and retrieves memories—and how these processes fail in memory disorders and psychiatric illness.
+
+## Principal Investigator
+**Salman E. Qasim, Ph.D.**
+- Assistant Professor of Neurosurgery, Rutgers Robert Wood Johnson Medical School
+- Core Faculty, Rutgers Brain Health Institute
+- ORCID: 0000-0001-8739-5962
+
+Dr. Qasim's research uses invasive human neurotechnology—intracranial EEG, human single-neuron recordings, and brain stimulation—to investigate how emotion, motivation, reward, and internal states shape the neural computations underlying human memory and cognition.
+
+### Education
+- Ph.D. Biomedical Engineering, Columbia University (2021)
+  - Dissertation: "In vivo electrophysiology in humans reveals neural codes for space and memory"
+  - Advisor: Joshua Jacobs
+- B.A. Cognitive Science (with Honors), UC Berkeley (2013)
+- B.A. Molecular and Cellular Biology, UC Berkeley (2013)
+
+### Training
+- Postdoctoral Fellow, Computational Psychiatry, Icahn School of Medicine at Mount Sinai (2021–2024)
+- Staff Research Associate, Neurological Surgery, UCSF (2013–2015)
+
+## Research Themes
+
+### 1. Human Intracranial Electrophysiology and Neurotechnology
+High-resolution recordings directly from the human brain using depth electrodes and microelectrode arrays in neurosurgical patients. This approach provides unparalleled access to neural activity underlying cognition.
+
+### 2. Human Single-Neuron Recordings and Neural Oscillations
+Studying how individual neurons fire in relation to local field potentials, theta oscillations, and phase precession in the human hippocampus and entorhinal cortex during memory and navigation.
+
+### 3. The Neuroscience of Emotional Memory
+Investigating how the amygdala and hippocampus interact to enhance encoding of emotionally significant experiences, and how emotion biases what we remember.
+
+### 4. Reward, Reinforcement Learning and Episodic Memory
+Understanding how reward prediction errors and affective states modulate memory formation, linking computational models of learning to neural activity in humans.
+
+### 5. Human Neurotechnology for Computational Psychiatry
+Developing neurotechnology-based approaches to understand and treat memory dysfunction in psychiatric disorders, using direct brain stimulation and computational models.
+
+## Key Publications
+- Qasim SE, Fried I, Jacobs J (2021). Phase precession in the human hippocampus and entorhinal cortex. Cell.
+- Qasim SE et al. (2019). Memory retrieval modulates spatial tuning of single neurons in the human entorhinal cortex. Nature Neuroscience.
+- Qasim SE, Mohan UR, Stein JM, Jacobs J (2023). Neuronal activity in the human amygdala and hippocampus enhances emotional memory encoding. Nature Human Behaviour.
+- Qasim SE, Deswal A, Saez I, Gu X (2024). Positive affect modulates memory by regulating the influence of reward prediction errors. Communications Psychology.
+
+## Contact
+- Website: https://qasimlab.rutgers.edu
+- Email: salman.qasim@rutgers.edu
+- Google Scholar: https://scholar.google.com/citations?user=STCkJC4AAAAJ
+- GitHub: https://github.com/seqasim
+- X/Twitter: https://x.com/QasimEtal
+
+## Key Pages
+- Home: https://qasimlab.rutgers.edu/
+- Research: https://qasimlab.rutgers.edu/research/
+- Publications: https://qasimlab.rutgers.edu/publications/
+- People: https://qasimlab.rutgers.edu/people/
+- Principal Investigator: https://qasimlab.rutgers.edu/people/salman-qasim/
+- Join the Lab: https://qasimlab.rutgers.edu/join/
+- Contact: https://qasimlab.rutgers.edu/contact/
+
+## Research Theme Pages
+- Human Intracranial Electrophysiology and Neurotechnology: https://qasimlab.rutgers.edu/research/human-intracranial-electrophysiology/
+- Human Single-Neuron Recordings and Neural Oscillations: https://qasimlab.rutgers.edu/research/human-single-neuron-recordings/
+- The Neuroscience of Emotional Memory: https://qasimlab.rutgers.edu/research/emotional-memory/
+- Reward, Reinforcement Learning and Episodic Memory: https://qasimlab.rutgers.edu/research/reward-and-episodic-memory/
+- Human Neurotechnology for Computational Psychiatry: https://qasimlab.rutgers.edu/research/computational-psychiatry/
+
+## Affiliations
+- Rutgers Robert Wood Johnson Medical School, Department of Neurosurgery
+- Rutgers Brain Health Institute (Core Member)
+- NTICe — New Jersey Translational Immunology & Cognitive Neuroscience Center (Board Member)

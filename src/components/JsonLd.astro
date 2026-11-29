@@ -1,0 +1,186 @@
+---
+/**
+ * JSON-LD structured data component for SEO and AI discoverability.
+ * Includes Person, ResearchOrganization, and BreadcrumbList schemas.
+ */
+import { siteConfig } from "../lib/site";
+
+interface Props {
+  /** Page title for breadcrumb */
+  pageTitle?: string;
+  /** URL path for breadcrumb (e.g., "/research", "/publications") */
+  pagePath?: string;
+  /** Additional breadcrumb items for nested pages */
+  breadcrumbs?: Array<{ name: string; url: string }>;
+  /** Include the full PI Person schema (homepage and PI page) */
+  includePerson?: boolean;
+  /** Include the ResearchOrganization schema (homepage) */
+  includeOrganization?: boolean;
+}
+
+const {
+  pageTitle,
+  pagePath,
+  breadcrumbs = [],
+  includePerson = false,
+  includeOrganization = false,
+} = Astro.props;
+
+const siteUrl = siteConfig.url;
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${siteUrl}/people/salman-qasim/#person`,
+  name: "Salman E. Qasim",
+  alternateName: "Salman Qasim",
+  givenName: "Salman",
+  familyName: "Qasim",
+  honorificSuffix: "Ph.D.",
+  jobTitle: "Assistant Professor of Neurosurgery",
+  worksFor: {
+    "@type": "Organization",
+    name: "Rutgers Robert Wood Johnson Medical School",
+    department: {
+      "@type": "Organization",
+      name: "Department of Neurosurgery",
+    },
+  },
+  affiliation: [
+    {
+      "@type": "Organization",
+      name: "Rutgers Brain Health Institute",
+      url: "https://brainhealthinstitute.rutgers.edu/",
+    },
+    {
+      "@type": "Organization",
+      name: "NTICe — New Jersey Translational Immunology & Cognitive Neuroscience Center",
+      url: "https://ntice.rutgers.edu/",
+    },
+  ],
+  alumniOf: [
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Columbia University",
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      name: "University of California, Berkeley",
+    },
+    {
+      "@type": "MedicalOrganization",
+      name: "Icahn School of Medicine at Mount Sinai",
+    },
+  ],
+  knowsAbout: [
+    "Human intracranial electrophysiology and neurotechnology",
+    "Human single-neuron recordings and neural oscillations",
+    "The neuroscience of emotional memory",
+    "Reward, reinforcement learning and episodic memory",
+    "Human neurotechnology for computational psychiatry",
+    "Intracranial EEG",
+    "Brain stimulation",
+    "Hippocampal theta rhythms",
+    "Phase precession",
+    "Memory encoding and retrieval",
+    "Reward prediction errors",
+    "Amygdala-hippocampal interactions",
+  ],
+  description:
+    "Cognitive neuroscientist using invasive human neurotechnology to understand how emotion, motivation, and internal states shape the neural computations underlying memory.",
+  email: "salman.qasim@rutgers.edu",
+  url: `${siteUrl}/people/salman-qasim/`,
+  sameAs: [
+    "https://scholar.google.com/citations?user=STCkJC4AAAAJ",
+    "https://github.com/seqasim",
+    "https://x.com/QasimEtal",
+    "https://orcid.org/0000-0001-8739-5962",
+    "https://sites.rutgers.edu/neurological-surgery/people/salman-qasim-phd/",
+  ],
+  image: `${siteUrl}/images/people/salman-qasim.jpg`,
+};
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "@id": `${siteUrl}/#organization`,
+  name: "Qasim Lab",
+  alternateName: "Qasim Laboratory",
+  description:
+    "A cognitive neuroscience research group using invasive human neurotechnology to understand how emotion, motivation, and internal states shape the neural computations underlying memory.",
+  url: siteUrl,
+  logo: `${siteUrl}/favicon.svg`,
+  image: `${siteUrl}/images/banner_picture_monet.jpg`,
+  email: "salman.qasim@rutgers.edu",
+  founder: {
+    "@id": `${siteUrl}/people/salman-qasim/#person`,
+  },
+  parentOrganization: {
+    "@type": "MedicalOrganization",
+    name: "Rutgers Robert Wood Johnson Medical School",
+    url: "https://rwjms.rutgers.edu/",
+    department: {
+      "@type": "Organization",
+      name: "Department of Neurosurgery",
+      url: "https://rwjms.rutgers.edu/department/neurological-surgery",
+    },
+  },
+  memberOf: [
+    {
+      "@type": "Organization",
+      name: "Rutgers Brain Health Institute",
+      url: "https://brainhealthinstitute.rutgers.edu/",
+    },
+  ],
+  knowsAbout: [
+    "Human memory",
+    "Intracranial electrophysiology",
+    "Single-neuron recordings",
+    "Emotional memory",
+    "Computational psychiatry",
+    "Brain stimulation",
+    "Neural oscillations",
+  ],
+  sameAs: [
+    "https://github.com/seqasim",
+    "https://x.com/QasimEtal",
+    "https://scholar.google.com/citations?user=STCkJC4AAAAJ",
+  ],
+};
+
+// Build breadcrumb list
+const breadcrumbItems = [{ name: "Home", url: siteUrl }];
+
+if (breadcrumbs.length > 0) {
+  breadcrumbs.forEach((item) => {
+    breadcrumbItems.push({ name: item.name, url: `${siteUrl}${item.url}` });
+  });
+} else if (pageTitle && pagePath) {
+  breadcrumbItems.push({ name: pageTitle, url: `${siteUrl}${pagePath}` });
+}
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: breadcrumbItems.map((item, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: item.name,
+    item: item.url,
+  })),
+};
+
+const schemas: object[] = [];
+if (includePerson) schemas.push(personSchema);
+if (includeOrganization) schemas.push(organizationSchema);
+if (breadcrumbItems.length > 1) schemas.push(breadcrumbSchema);
+---
+
+{
+  schemas.map((schema) => (
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(schema, null, 0)}
+    />
+  ))
+}

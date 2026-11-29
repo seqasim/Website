@@ -9,10 +9,13 @@ interface Props {
   photo?: string;
   photoPosition?: string;
   email?: string;
+  /** Optional link to a dedicated page */
+  href?: string;
 }
 
-const { name, role, bio, photo, photoPosition = "center center", email } = Astro.props;
+const { name, role, bio, photo, photoPosition = "center center", email, href } = Astro.props;
 const photoSrc = photo ? withBase(photo) : undefined;
+const linkHref = href ? withBase(href) : undefined;
 ---
 
 <Card class="text-center">
@@ -39,6 +42,13 @@ const photoSrc = photo ? withBase(photo) : undefined;
     email && (
       <a href={`mailto:${email}`} class="mt-3 inline-block text-sm text-muted hover:text-accent">
         {email}
+      </a>
+    )
+  }
+  {
+    linkHref && (
+      <a href={linkHref} class="mt-3 inline-block text-sm font-medium text-accent hover:underline">
+        View profile →
       </a>
     )
   }

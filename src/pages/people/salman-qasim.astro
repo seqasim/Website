@@ -1,0 +1,267 @@
+---
+/**
+ * Dedicated PI page for Salman E. Qasim with scientific biography.
+ * This page provides comprehensive information for search engines and AI assistants.
+ */
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Section from "../../components/Section.astro";
+import Button from "../../components/Button.astro";
+import { siteConfig, withBase } from "../../lib/site";
+import { getCollection } from "astro:content";
+import { byYearDesc } from "../../lib/site";
+
+const publications = (await getCollection("publications")).sort(byYearDesc);
+const featuredPubs = publications.filter((p) => p.data.featured).slice(0, 5);
+---
+
+<BaseLayout
+  title="Salman E. Qasim, Ph.D. | Principal Investigator | Qasim Lab"
+  description="Salman E. Qasim is a cognitive neuroscientist using invasive human neurotechnology—intracranial EEG, single-neuron recordings, brain stimulation—to understand how emotion, motivation, and internal states shape human memory."
+  breadcrumbs={[
+    { name: "People", url: "/people" },
+    { name: "Salman E. Qasim", url: "/people/salman-qasim" },
+  ]}
+  includePerson={true}
+>
+  <Section>
+    <a
+      href={withBase("/people")}
+      class="mb-8 inline-block text-sm font-medium text-muted hover:text-accent"
+    >
+      &larr; Back to People
+    </a>
+
+    <div class="grid gap-10 lg:grid-cols-[280px_1fr] lg:gap-14">
+      <aside class="lg:sticky lg:top-24 lg:self-start">
+        <div class="overflow-hidden rounded-xl bg-surface">
+          <img
+            src={withBase("/images/people/salman-qasim.jpg")}
+            alt="Salman E. Qasim, Ph.D."
+            class="aspect-square w-full object-cover object-[center_35%]"
+          />
+        </div>
+        <div class="mt-6 space-y-3">
+          <p class="text-sm font-medium text-accent">Principal Investigator</p>
+          <h1 class="font-display text-2xl font-semibold text-foreground">
+            Salman E. Qasim, Ph.D.
+          </h1>
+          <p class="text-sm text-muted">
+            Assistant Professor of Neurosurgery<br />
+            Rutgers Robert Wood Johnson Medical School
+          </p>
+          <p class="text-sm text-muted">
+            Core Faculty<br />
+            Rutgers Brain Health Institute
+          </p>
+        </div>
+        <div class="mt-6 space-y-2">
+          <a
+            href={`mailto:${siteConfig.contact.email}`}
+            class="block text-sm text-accent hover:underline"
+          >
+            {siteConfig.contact.email}
+          </a>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a
+            href={siteConfig.contact.scholar}
+            class="rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google Scholar
+          </a>
+          <a
+            href="https://orcid.org/0000-0001-8739-5962"
+            class="rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ORCID
+          </a>
+          <a
+            href={siteConfig.contact.github}
+            class="rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            href={siteConfig.contact.twitter}
+            class="rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            X/Twitter
+          </a>
+        </div>
+      </aside>
+
+      <article class="prose-content max-w-3xl">
+        <h2 class="font-display text-3xl font-semibold text-foreground">
+          Using invasive human neurotechnology to understand memory
+        </h2>
+        
+        <p class="mt-6 text-lg text-muted">
+          Dr. Qasim's research uses invasive human neurotechnology—intracranial EEG, human single-neuron recordings, and brain stimulation—to understand how emotion, motivation, reward, and internal states shape the neural computations underlying human memory and cognition.
+        </p>
+
+        <div class="mt-10">
+          <h3 class="font-display text-xl font-semibold text-foreground">
+            Scientific Biography
+          </h3>
+          <div class="mt-4 space-y-4 text-muted">
+            <p>
+              Salman E. Qasim is an Assistant Professor in the Department of Neurosurgery at Rutgers Robert Wood Johnson Medical School and Core Faculty at the Rutgers Brain Health Institute. His laboratory investigates the neural computations that make memories persist—and how these processes fail in memory disorders and psychiatric illness.
+            </p>
+            <p>
+              Dr. Qasim's work is distinguished by its use of direct brain recordings in awake, behaving humans. By recording from depth electrodes and microelectrode arrays implanted in patients undergoing clinical monitoring for epilepsy surgery, his research accesses neural activity at resolutions unavailable through non-invasive methods—from local field potentials to the firing of individual neurons.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10">
+          <h3 class="font-display text-xl font-semibold text-foreground">
+            Research Expertise
+          </h3>
+          <p class="mt-4 text-muted">
+            Dr. Qasim's research spans five interconnected themes, each explored in depth on the lab's research pages.
+          </p>
+          <div class="mt-6 space-y-8">
+            <div class="border-l-2 border-ink pl-5">
+              <h4 class="font-semibold text-foreground">
+                <a href={withBase("/research/human-intracranial-electrophysiology")} class="hover:text-accent">
+                  Human Intracranial Electrophysiology and Neurotechnology
+                </a>
+              </h4>
+              <p class="mt-2 text-muted">
+                Dr. Qasim's research is built on direct brain recordings in awake, behaving humans. By recording from depth electrodes and microelectrode arrays implanted in patients undergoing clinical monitoring for epilepsy surgery, his work accesses neural activity at resolutions unavailable through non-invasive methods—from local field potentials to the firing of individual neurons. This high-resolution approach provides unparalleled access to the neural computations underlying cognition.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/human-intracranial-electrophysiology")} class="text-accent hover:underline">Explore this theme →</a>
+              </p>
+            </div>
+
+            <div class="border-l-2 border-ink pl-5">
+              <h4 class="font-semibold text-foreground">
+                <a href={withBase("/research/human-single-neuron-recordings")} class="hover:text-accent">
+                  Human Single-Neuron Recordings and Neural Oscillations
+                </a>
+              </h4>
+              <p class="mt-2 text-muted">
+                Dr. Qasim studies how individual neurons fire in relation to local field potentials and theta oscillations during memory and navigation. His doctoral work at Columbia University established the first evidence for <strong>phase precession</strong> in the human hippocampus and entorhinal cortex (<a href="https://www.cell.com/cell/fulltext/S0092-8674(21)00496-7" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Cell</em>, 2021</a>)—demonstrating that human neurons shift their firing phase relative to ongoing theta oscillations, providing direct evidence that temporal codes for memory exist in the human brain. His research on <strong>entorhinal retrieval cells</strong> (<a href="https://www.nature.com/articles/s41593-019-0523-z" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Neuroscience</em>, 2019</a>) showed that goal-related memory retrieval modulates the spatial firing properties of human entorhinal neurons. Collaborative work has also characterized <strong>functionally distinct theta oscillations</strong> in the human hippocampus (<a href="https://www.nature.com/articles/s41467-020-16290-3" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Communications</em>, 2020</a>).
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/human-single-neuron-recordings")} class="text-accent hover:underline">Explore this theme →</a>
+              </p>
+            </div>
+
+            <div class="border-l-2 border-ink pl-5">
+              <h4 class="font-semibold text-foreground">
+                <a href={withBase("/research/emotional-memory")} class="hover:text-accent">
+                  The Neuroscience of Emotional Memory
+                </a>
+              </h4>
+              <p class="mt-2 text-muted">
+                A central theme of Dr. Qasim's research is understanding how the amygdala and hippocampus interact to enhance encoding of emotionally significant experiences. His work on <strong>emotional memory encoding</strong> (<a href="https://www.nature.com/articles/s41562-022-01502-8" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Human Behaviour</em>, 2023</a>) demonstrated that neuronal activity in the human amygdala and hippocampus enhances memory formation for emotional content. Ongoing work investigates <strong>grid-like representations of emotion space</strong> in the human entorhinal cortex (<a href="https://www.biorxiv.org/content/10.1101/2023.08.10.552884v1" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>bioRxiv</em></a>), suggesting the brain may organize emotional experiences using the same neural machinery that encodes physical space.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/emotional-memory")} class="text-accent hover:underline">Explore this theme →</a>
+              </p>
+            </div>
+
+            <div class="border-l-2 border-ink pl-5">
+              <h4 class="font-semibold text-foreground">
+                <a href={withBase("/research/reward-and-episodic-memory")} class="hover:text-accent">
+                  Reward, Reinforcement Learning and Episodic Memory
+                </a>
+              </h4>
+              <p class="mt-2 text-muted">
+                Dr. Qasim investigates how reward prediction errors and affective states modulate memory formation, linking computational models of learning to neural activity. During his postdoctoral training at Mount Sinai, his work (<a href="https://www.nature.com/articles/s44271-024-00106-4" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Communications Psychology</em>, 2024</a>) revealed that <strong>positive affect shapes memory</strong> by regulating the influence of reward prediction errors—connecting reinforcement learning mechanisms to episodic memory formation. Ongoing work examines <strong>hippocampal-cingulate dynamics</strong> that link reinforcement learning and memory (<a href="https://www.biorxiv.org/content/10.64898/2026.09.10.750374v1" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>bioRxiv</em>, 2026</a>).
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/reward-and-episodic-memory")} class="text-accent hover:underline">Explore this theme →</a>
+              </p>
+            </div>
+
+            <div class="border-l-2 border-ink pl-5">
+              <h4 class="font-semibold text-foreground">
+                <a href={withBase("/research/computational-psychiatry")} class="hover:text-accent">
+                  Human Neurotechnology for Computational Psychiatry
+                </a>
+              </h4>
+              <p class="mt-2 text-muted">
+                Dr. Qasim's research program aims to develop neurotechnology-based approaches to understand and treat memory dysfunction in psychiatric disorders. By combining direct brain recordings and stimulation with computational models of cognition, his work seeks to identify biomarkers and interventions for conditions featuring maladaptive memory, including PTSD, depression, and Alzheimer's disease. This approach draws on his training in computational psychiatry at Mount Sinai's Center for Computational Psychiatry.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/computational-psychiatry")} class="text-accent hover:underline">Explore this theme →</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10">
+          <h3 class="font-display text-xl font-semibold text-foreground">
+            Education and Training
+          </h3>
+          <ul class="mt-4 space-y-3 text-muted">
+            <li>
+              <strong class="text-foreground">Ph.D. Biomedical Engineering</strong>, Columbia University (2021)<br />
+              <span class="text-sm">Dissertation: "In vivo electrophysiology in humans reveals neural codes for space and memory"</span><br />
+              <span class="text-sm">Advisor: Joshua Jacobs</span>
+            </li>
+            <li>
+              <strong class="text-foreground">Postdoctoral Fellowship, Computational Psychiatry</strong>, Icahn School of Medicine at Mount Sinai (2021–2024)<br />
+              <span class="text-sm">Center for Computational Psychiatry and Department of Neuroscience</span>
+            </li>
+            <li>
+              <strong class="text-foreground">B.A. Cognitive Science (with Honors)</strong>, University of California, Berkeley (2013)
+            </li>
+            <li>
+              <strong class="text-foreground">B.A. Molecular and Cellular Biology</strong>, University of California, Berkeley (2013)
+            </li>
+            <!-- TODO: Salman - Please verify and add any additional degrees, honors, or awards -->
+          </ul>
+        </div>
+
+        <div class="mt-10">
+          <h3 class="font-display text-xl font-semibold text-foreground">
+            Selected Publications
+          </h3>
+          <ul class="mt-4 space-y-4">
+            {
+              featuredPubs.map((pub) => (
+                <li class="border-l-2 border-border pl-4">
+                  <p class="font-medium text-foreground">{pub.data.title}</p>
+                  <p class="mt-1 text-sm text-muted">
+                    {pub.data.authors.slice(0, 3).join(", ")}
+                    {pub.data.authors.length > 3 && " et al."}
+                  </p>
+                  <p class="text-sm text-muted">
+                    <em>{pub.data.journal}</em>, {pub.data.year}
+                    {pub.data.link && (
+                      <a
+                        href={pub.data.link}
+                        class="ml-2 text-accent hover:underline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        View paper →
+                      </a>
+                    )}
+                  </p>
+                </li>
+              ))
+            }
+          </ul>
+          <div class="mt-6">
+            <Button href={withBase("/publications")} variant="secondary">
+              View all publications
+            </Button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </Section>
+</BaseLayout>
