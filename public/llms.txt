@@ -63,11 +63,11 @@ Developing neurotechnology-based approaches to understand and treat memory dysfu
 - Contact: https://qasimlab.rutgers.edu/contact/
 
 ## Research Theme Pages
-- Human Intracranial Electrophysiology: https://qasimlab.rutgers.edu/research/human-intracranial-electrophysiology/
-- Human Single-Neuron Recordings: https://qasimlab.rutgers.edu/research/human-single-neuron-recordings/
-- Emotional Memory: https://qasimlab.rutgers.edu/research/emotional-memory/
-- Reward and Episodic Memory: https://qasimlab.rutgers.edu/research/reward-and-episodic-memory/
-- Computational Psychiatry: https://qasimlab.rutgers.edu/research/computational-psychiatry/
+- Human Intracranial Electrophysiology and Neurotechnology: https://qasimlab.rutgers.edu/research/human-intracranial-electrophysiology/
+- Human Single-Neuron Recordings and Neural Oscillations: https://qasimlab.rutgers.edu/research/human-single-neuron-recordings/
+- The Neuroscience of Emotional Memory: https://qasimlab.rutgers.edu/research/emotional-memory/
+- Reward, Reinforcement Learning and Episodic Memory: https://qasimlab.rutgers.edu/research/reward-and-episodic-memory/
+- Human Neurotechnology for Computational Psychiatry: https://qasimlab.rutgers.edu/research/computational-psychiatry/
 
 ## Affiliations
 - Rutgers Robert Wood Johnson Medical School, Department of Neurosurgery

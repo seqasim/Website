@@ -125,49 +125,77 @@ const featuredPubs = publications.filter((p) => p.data.featured).slice(0, 5);
           <h3 class="font-display text-xl font-semibold text-foreground">
             Research Expertise
           </h3>
-          <div class="mt-4 space-y-6">
-            <div>
+          <p class="mt-4 text-muted">
+            Dr. Qasim's research spans five interconnected themes, each explored in depth on the lab's research pages.
+          </p>
+          <div class="mt-6 space-y-8">
+            <div class="border-l-2 border-ink pl-5">
               <h4 class="font-semibold text-foreground">
-                Human Phase Precession and Temporal Coding
+                <a href={withBase("/research/human-intracranial-electrophysiology")} class="hover:text-accent">
+                  Human Intracranial Electrophysiology and Neurotechnology
+                </a>
               </h4>
               <p class="mt-2 text-muted">
-                Dr. Qasim's doctoral work at Columbia University, supervised by <a href="https://memory.psych.columbia.edu/" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer">Joshua Jacobs</a>, established the first evidence for phase precession in the human hippocampus and entorhinal cortex—a temporal coding mechanism previously documented only in rodents. This work, <a href="https://www.cell.com/cell/fulltext/S0092-8674(21)00496-7" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer">published in <em>Cell</em> (2021)</a>, demonstrated that human neurons shift their firing phase relative to ongoing theta oscillations during spatial navigation, providing direct evidence that temporal codes for memory exist in the human brain. This expertise in neuron–LFP interactions and hippocampal oscillations continues to inform the lab's approach to understanding how neural firing patterns support memory encoding and retrieval.
+                Dr. Qasim's research is built on direct brain recordings in awake, behaving humans. By recording from depth electrodes and microelectrode arrays implanted in patients undergoing clinical monitoring for epilepsy surgery, his work accesses neural activity at resolutions unavailable through non-invasive methods—from local field potentials to the firing of individual neurons. This high-resolution approach provides unparalleled access to the neural computations underlying cognition.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/human-intracranial-electrophysiology")} class="text-accent hover:underline">Explore this theme →</a>
               </p>
             </div>
 
-            <div>
+            <div class="border-l-2 border-ink pl-5">
               <h4 class="font-semibold text-foreground">
-                Entorhinal Retrieval Cells and Memory Representations
+                <a href={withBase("/research/human-single-neuron-recordings")} class="hover:text-accent">
+                  Human Single-Neuron Recordings and Neural Oscillations
+                </a>
               </h4>
               <p class="mt-2 text-muted">
-                His research on single-neuron representations of human memory has revealed how spatial tuning of entorhinal cortex neurons changes during memory retrieval. Work <a href="https://www.nature.com/articles/s41593-019-0523-z" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer">published in <em>Nature Neuroscience</em> (2019)</a> showed that goal-related memory retrieval modulates the spatial firing properties of human entorhinal neurons—demonstrating that memory and navigation share neural substrates in the human brain. These findings provide foundational evidence for population coding mechanisms in human episodic memory.
+                Dr. Qasim studies how individual neurons fire in relation to local field potentials and theta oscillations during memory and navigation. His doctoral work at Columbia University established the first evidence for <strong>phase precession</strong> in the human hippocampus and entorhinal cortex (<a href="https://www.cell.com/cell/fulltext/S0092-8674(21)00496-7" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Cell</em>, 2021</a>)—demonstrating that human neurons shift their firing phase relative to ongoing theta oscillations, providing direct evidence that temporal codes for memory exist in the human brain. His research on <strong>entorhinal retrieval cells</strong> (<a href="https://www.nature.com/articles/s41593-019-0523-z" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Neuroscience</em>, 2019</a>) showed that goal-related memory retrieval modulates the spatial firing properties of human entorhinal neurons. Collaborative work has also characterized <strong>functionally distinct theta oscillations</strong> in the human hippocampus (<a href="https://www.nature.com/articles/s41467-020-16290-3" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Communications</em>, 2020</a>).
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/human-single-neuron-recordings")} class="text-accent hover:underline">Explore this theme →</a>
               </p>
             </div>
 
-            <div>
+            <div class="border-l-2 border-ink pl-5">
               <h4 class="font-semibold text-foreground">
-                Emotional Memory and Amygdala–Hippocampal Interactions
+                <a href={withBase("/research/emotional-memory")} class="hover:text-accent">
+                  The Neuroscience of Emotional Memory
+                </a>
               </h4>
               <p class="mt-2 text-muted">
-                A central theme of Dr. Qasim's research is understanding how emotion shapes what we remember. His work on emotional memory encoding, <a href="https://www.nature.com/articles/s41562-022-01502-8" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer">published in <em>Nature Human Behaviour</em> (2023)</a>, demonstrated that neuronal activity in the human amygdala and hippocampus enhances memory formation for emotionally significant experiences. This research bridges the gap between animal models of emotional memory and human cognition, with implications for understanding trauma-related disorders and memory biases in psychiatric illness.
+                A central theme of Dr. Qasim's research is understanding how the amygdala and hippocampus interact to enhance encoding of emotionally significant experiences. His work on <strong>emotional memory encoding</strong> (<a href="https://www.nature.com/articles/s41562-022-01502-8" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Nature Human Behaviour</em>, 2023</a>) demonstrated that neuronal activity in the human amygdala and hippocampus enhances memory formation for emotional content. Ongoing work investigates <strong>grid-like representations of emotion space</strong> in the human entorhinal cortex (<a href="https://www.biorxiv.org/content/10.1101/2023.08.10.552884v1" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>bioRxiv</em></a>), suggesting the brain may organize emotional experiences using the same neural machinery that encodes physical space.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/emotional-memory")} class="text-accent hover:underline">Explore this theme →</a>
               </p>
             </div>
 
-            <div>
+            <div class="border-l-2 border-ink pl-5">
               <h4 class="font-semibold text-foreground">
-                Affect, Reward Prediction Errors, and Memory Formation
+                <a href={withBase("/research/reward-and-episodic-memory")} class="hover:text-accent">
+                  Reward, Reinforcement Learning and Episodic Memory
+                </a>
               </h4>
               <p class="mt-2 text-muted">
-                During his postdoctoral training in computational psychiatry at the Icahn School of Medicine at Mount Sinai, Dr. Qasim investigated how reward and affective states modulate memory. His work <a href="https://www.nature.com/articles/s44271-024-00106-4" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer">published in <em>Communications Psychology</em> (2024)</a> revealed that positive affect shapes memory by regulating the influence of reward prediction errors—connecting reinforcement learning mechanisms to episodic memory formation. This computational approach to understanding memory provides a framework for developing interventions for mood and memory disorders.
+                Dr. Qasim investigates how reward prediction errors and affective states modulate memory formation, linking computational models of learning to neural activity. During his postdoctoral training at Mount Sinai, his work (<a href="https://www.nature.com/articles/s44271-024-00106-4" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>Communications Psychology</em>, 2024</a>) revealed that <strong>positive affect shapes memory</strong> by regulating the influence of reward prediction errors—connecting reinforcement learning mechanisms to episodic memory formation. Ongoing work examines <strong>hippocampal-cingulate dynamics</strong> that link reinforcement learning and memory (<a href="https://www.biorxiv.org/content/10.64898/2026.09.10.750374v1" class="text-accent hover:underline" target="_blank" rel="noopener noreferrer"><em>bioRxiv</em>, 2026</a>).
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/reward-and-episodic-memory")} class="text-accent hover:underline">Explore this theme →</a>
               </p>
             </div>
 
-            <div>
+            <div class="border-l-2 border-ink pl-5">
               <h4 class="font-semibold text-foreground">
-                Human Neurotechnology for Computational Psychiatry
+                <a href={withBase("/research/computational-psychiatry")} class="hover:text-accent">
+                  Human Neurotechnology for Computational Psychiatry
+                </a>
               </h4>
               <p class="mt-2 text-muted">
-                Dr. Qasim's research program aims to develop neurotechnology-based approaches to understand and treat memory dysfunction. By combining direct brain recordings and stimulation with computational models of cognition, his work seeks to identify biomarkers and interventions for conditions featuring maladaptive memory, including PTSD, depression, and Alzheimer's disease.
+                Dr. Qasim's research program aims to develop neurotechnology-based approaches to understand and treat memory dysfunction in psychiatric disorders. By combining direct brain recordings and stimulation with computational models of cognition, his work seeks to identify biomarkers and interventions for conditions featuring maladaptive memory, including PTSD, depression, and Alzheimer's disease. This approach draws on his training in computational psychiatry at Mount Sinai's Center for Computational Psychiatry.
+              </p>
+              <p class="mt-2 text-sm text-muted">
+                <a href={withBase("/research/computational-psychiatry")} class="text-accent hover:underline">Explore this theme →</a>
               </p>
             </div>
           </div>
@@ -194,42 +222,6 @@ const featuredPubs = publications.filter((p) => p.data.featured).slice(0, 5);
               <strong class="text-foreground">B.A. Molecular and Cellular Biology</strong>, University of California, Berkeley (2013)
             </li>
             <!-- TODO: Salman - Please verify and add any additional degrees, honors, or awards -->
-          </ul>
-        </div>
-
-        <div class="mt-10">
-          <h3 class="font-display text-xl font-semibold text-foreground">
-            Research Themes
-          </h3>
-          <p class="mt-4 text-muted">
-            The lab investigates five interconnected research themes. Each page provides accessible explanations, key questions, and relevant publications.
-          </p>
-          <ul class="mt-4 space-y-2">
-            <li>
-              <a href={withBase("/research/human-intracranial-electrophysiology")} class="text-accent hover:underline">
-                Human Intracranial Electrophysiology and Neurotechnology
-              </a>
-            </li>
-            <li>
-              <a href={withBase("/research/human-single-neuron-recordings")} class="text-accent hover:underline">
-                Human Single-Neuron Recordings and Neural Oscillations
-              </a>
-            </li>
-            <li>
-              <a href={withBase("/research/emotional-memory")} class="text-accent hover:underline">
-                The Neuroscience of Emotional Memory
-              </a>
-            </li>
-            <li>
-              <a href={withBase("/research/reward-and-episodic-memory")} class="text-accent hover:underline">
-                Reward, Reinforcement Learning and Episodic Memory
-              </a>
-            </li>
-            <li>
-              <a href={withBase("/research/computational-psychiatry")} class="text-accent hover:underline">
-                Human Neurotechnology for Computational Psychiatry
-              </a>
-            </li>
           </ul>
         </div>
 
