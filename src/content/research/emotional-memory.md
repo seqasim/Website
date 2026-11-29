@@ -1,7 +1,7 @@
 ---
 title: "The Neuroscience of Emotional Memory"
 summary: "Investigating how the amygdala and hippocampus interact to enhance encoding of emotionally significant experiences."
-order: 12
+order: 3
 icon: "cognition"
 ---
 

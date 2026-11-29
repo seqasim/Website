@@ -1,8 +1,8 @@
 ---
 title: "Human Single-Neuron Recordings and Neural Oscillations"
 summary: "Studying how individual neurons fire in relation to local field potentials, theta oscillations, and phase precession during memory and navigation."
-order: 11
-icon: "neural-network"
+order: 2
+icon: "brain"
 ---
 
 <!-- DRAFT FOR REVIEW: This page is a draft for Salman to review and edit. Last updated: November 2026. Author: Salman E. Qasim -->
@@ -10,6 +10,8 @@ icon: "neural-network"
 **Using invasive human neurotechnology to understand how emotion, motivation, and internal states shape the neural computations underlying memory.**
 
 The ability to record from individual neurons in the awake, behaving human brain represents one of the most remarkable opportunities in neuroscience. By isolating single-unit activity from microelectrode recordings, researchers can study the computations that underlie human cognition at the level of individual cells.
+
+Memory is not a static store—retrieval dynamically reshapes neural representations. We study how single neurons in the human entorhinal cortex and hippocampus encode contextual goals and episodic memories, revealing how neural activity patterns support both spatial navigation and memory-guided behavior.
 
 ## From Rodent Models to Human Neurons
 
