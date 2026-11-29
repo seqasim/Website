@@ -1,7 +1,7 @@
 ---
 title: "Human Intracranial Electrophysiology and Neurotechnology"
 summary: "High-resolution recordings directly from the human brain using depth electrodes and microelectrode arrays in neurosurgical patients."
-order: 10
+order: 1
 icon: "neuron"
 ---
 

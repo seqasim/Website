@@ -12,4 +12,13 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  redirects: {
+    // Legacy research pages redirect to consolidated theme pages
+    "/research/direct-brain-recordings/": "/research/human-intracranial-electrophysiology/",
+    "/research/memory-goal-cognition/": "/research/human-single-neuron-recordings/",
+    "/research/emotion-decision-making/": "/research/emotional-memory/",
+    "/research/computational-methods/": "/research/computational-psychiatry/",
+  },
+  // Ensure trailing slashes for consistency
+  trailingSlash: "always",
 });

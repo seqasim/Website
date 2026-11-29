@@ -1,8 +1,8 @@
 ---
 title: "Reward, Reinforcement Learning and Episodic Memory"
 summary: "Understanding how reward prediction errors and affective states modulate memory formation, linking computational models of learning to neural activity."
-order: 13
-icon: "wise"
+order: 4
+icon: "learning"
 ---
 
 <!-- DRAFT FOR REVIEW: This page is a draft for Salman to review and edit. Last updated: November 2026. Author: Salman E. Qasim -->

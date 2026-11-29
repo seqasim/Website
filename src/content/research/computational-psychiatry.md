@@ -1,7 +1,7 @@
 ---
 title: "Human Neurotechnology for Computational Psychiatry"
 summary: "Developing neurotechnology-based approaches to understand and treat memory dysfunction in psychiatric disorders."
-order: 14
+order: 5
 icon: "mental-health"
 ---
 
@@ -23,6 +23,8 @@ This approach offers several advantages over purely descriptive characterization
 - **Intervention**: Understanding computational mechanisms suggests where to intervene
 
 Applied to memory disorders, computational psychiatry asks: What computations are disrupted, and how can they be restored?
+
+We develop and apply computational tools to extract meaning from complex neural datasets—including methods for detecting place cells across species, modeling behavioral learning dynamics, and relating single-neuron spiking to local field potential oscillations. This approach integrates neural engineering, computational psychiatry, and rigorous statistical inference to connect mechanistic hypotheses to human brain data.
 
 ## Memory Biases in Psychiatric Disorders
 
