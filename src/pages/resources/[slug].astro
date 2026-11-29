@@ -24,6 +24,10 @@ const { Content } = await render(entry);
 <BaseLayout
   title={`${entry.data.title} | Qasim Lab`}
   description={entry.data.summary}
+  breadcrumbs={[
+    { name: "Resources", url: "/resources" },
+    { name: entry.data.title, url: `/resources/${entry.id}` },
+  ]}
 >
   <Section>
     <div class="grid gap-10 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-14">

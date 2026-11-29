@@ -47,7 +47,10 @@ const bigQuestions = [
 ];
 ---
 
-<BaseLayout>
+<BaseLayout
+  includePerson={true}
+  includeOrganization={true}
+>
   <Hero
     headline="What makes memories sticky?"
     subheadline="We study the mental computations that encode, strengthen, and retrieve memories — and how those processes fail in memory loss and mental health disorders."
@@ -161,6 +164,7 @@ const bigQuestions = [
             photo={pi.data.photo}
             photoPosition={pi.data.photoPosition}
             email={pi.data.email}
+            href="/people/salman-qasim"
           />
         )
       }

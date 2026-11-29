@@ -3,8 +3,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Section from "../components/Section.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import PublicationItem from "../components/PublicationItem.astro";
+import PublicationsJsonLd from "../components/PublicationsJsonLd.astro";
 import { getCollection } from "astro:content";
-import { byOrder, byYearDesc, siteConfig } from "../lib/site";
+import { byOrder, byYearDesc, siteConfig, withBase } from "../lib/site";
 
 const publications = (await getCollection("publications")).sort(byYearDesc);
 const mediaCoverage = (await getCollection("media")).sort(byOrder);
@@ -26,8 +27,11 @@ const years = Object.keys(byYear)
 
 <BaseLayout
   title="Publications | Qasim Lab"
-  description="Publications from the Qasim Lab on memory, mental health, and intracranial neuroscience."
+  description="Peer-reviewed publications from the Qasim Lab on human memory, intracranial electrophysiology, single-neuron recordings, emotional memory, and computational psychiatry."
+  breadcrumbTitle="Publications"
+  breadcrumbPath="/publications"
 >
+  <PublicationsJsonLd publications={publications} />
   <Section>
     <SectionHeading
       eyebrow="Publications"
@@ -35,16 +39,59 @@ const years = Object.keys(byYear)
       intro="Peer-reviewed papers from the lab, grouped by year. For a complete list, see our Google Scholar profile."
       showRule
     />
-    <p class="mb-10">
+    <div class="mb-10 flex flex-wrap gap-4">
       <a
         href={siteConfig.contact.scholar}
         class="text-sm font-medium text-accent hover:underline"
         target="_blank"
         rel="noopener noreferrer"
       >
-        View all publications on Google Scholar &rarr;
+        View all publications on Google Scholar →
       </a>
-    </p>
+      <span class="text-muted">|</span>
+      <a
+        href={withBase("/people/salman-qasim")}
+        class="text-sm font-medium text-accent hover:underline"
+      >
+        Meet the Principal Investigator →
+      </a>
+    </div>
+    
+    <div class="mb-12 rounded-xl border border-border bg-surface p-6">
+      <h3 class="font-display text-lg font-semibold text-foreground mb-4">
+        Explore Research Themes
+      </h3>
+      <p class="text-sm text-muted mb-4">
+        Our publications span five interconnected research areas. Each theme page provides accessible explanations, key questions, and curated references.
+      </p>
+      <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        <li>
+          <a href={withBase("/research/human-intracranial-electrophysiology")} class="text-sm text-accent hover:underline">
+            Human Intracranial Electrophysiology
+          </a>
+        </li>
+        <li>
+          <a href={withBase("/research/human-single-neuron-recordings")} class="text-sm text-accent hover:underline">
+            Single-Neuron Recordings
+          </a>
+        </li>
+        <li>
+          <a href={withBase("/research/emotional-memory")} class="text-sm text-accent hover:underline">
+            Emotional Memory
+          </a>
+        </li>
+        <li>
+          <a href={withBase("/research/reward-and-episodic-memory")} class="text-sm text-accent hover:underline">
+            Reward and Episodic Memory
+          </a>
+        </li>
+        <li>
+          <a href={withBase("/research/computational-psychiatry")} class="text-sm text-accent hover:underline">
+            Computational Psychiatry
+          </a>
+        </li>
+      </ul>
+    </div>
 
     {
       mediaCoverage.length > 0 && (

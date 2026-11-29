@@ -1,0 +1,65 @@
+---
+/**
+ * JSON-LD FAQPage structured data component.
+ * Extracts FAQ questions and answers from markdown content.
+ */
+
+interface Props {
+  content: string;
+  pageUrl: string;
+}
+
+const { content, pageUrl } = Astro.props;
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+function extractFaqs(markdown: string): FaqItem[] {
+  const faqs: FaqItem[] = [];
+  
+  const faqSection = markdown.match(/## Frequently Asked Questions[\s\S]*?(?=\n---|\n## |$)/);
+  if (!faqSection) return faqs;
+  
+  const faqContent = faqSection[0];
+  
+  const questionBlocks = faqContent.split(/\n### /).slice(1);
+  
+  for (const block of questionBlocks) {
+    const lines = block.trim().split('\n');
+    const question = lines[0].trim();
+    
+    const answerLines = lines.slice(1).filter(line => line.trim() !== '');
+    const answer = answerLines.join(' ').trim();
+    
+    if (question && answer) {
+      faqs.push({ question, answer });
+    }
+  }
+  
+  return faqs;
+}
+
+const faqs = extractFaqs(content);
+
+const faqSchema = faqs.length > 0 ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+} : null;
+---
+
+{faqSchema && (
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(faqSchema, null, 0)}
+  />
+)}

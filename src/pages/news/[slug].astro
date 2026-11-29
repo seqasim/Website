@@ -19,6 +19,10 @@ const { Content } = await render(entry);
 <BaseLayout
   title={`${entry.data.title} | Qasim Lab`}
   description={entry.data.summary}
+  breadcrumbs={[
+    { name: "News", url: "/news" },
+    { name: entry.data.title, url: `/news/${entry.id}` },
+  ]}
 >
   <Section>
     <a
