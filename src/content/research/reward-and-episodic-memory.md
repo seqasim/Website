@@ -98,7 +98,7 @@ Computational psychiatry uses formal mathematical models—often from reinforcem
 - [Positive affect modulates memory by regulating the influence of reward prediction errors](https://www.nature.com/articles/s44271-024-00106-4) — *Communications Psychology* (2024)
 - [Hippocampal-cingulate dynamics in the human brain link reinforcement-learning and memory](https://www.biorxiv.org/content/10.64898/2026.09.10.750374v1) — *bioRxiv* (2026)
 - [Sustained activity of human substantia nigra neurons reflect prior rewards](https://www.cell.com/iscience/home) — *iScience* (2026)
-- [Coordinated prefrontal dynamics sustain task-state representations during learning](https://www.biorxiv.org/content/10.64898/2026.05.03.722562v2.abstract) — *bioRxiv* (2026)
+- [Coordinated human prefrontal dynamics sustain task-state representations during learning](https://www.biorxiv.org/content/10.64898/2026.05.03.722562v2.abstract) — *bioRxiv* (2026)
 
 ---
 

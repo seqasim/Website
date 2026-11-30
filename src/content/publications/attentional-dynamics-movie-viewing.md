@@ -11,4 +11,8 @@ tags:
   - "attention"
   - "single-neuron"
   - "naturalistic viewing"
+keyFindings:
+  - "Using a public dataset, we related 814 single neurons recorded in 14 neurosurgical patients to their eye movements while they watched an eight-minute movie."
+  - "Taken together, the neurons tracked a combined eye state, mainly how often the eyes jumped and pupil size, even though each neuron was only weakly linked to it."
+  - "The signal was spread redundantly across brain regions, so eye-tracking could offer a non-invasive window onto population-level neural states in humans."
 ---

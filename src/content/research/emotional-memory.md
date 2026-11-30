@@ -87,7 +87,7 @@ No. While remembering emotionally significant events is usually adaptive, excess
 ## Related Publications from the Lab
 
 - [Neuronal activity in the human amygdala and hippocampus enhances emotional memory encoding](https://www.nature.com/articles/s41562-022-01502-8) — *Nature Human Behaviour* (2023)
-- [Neurons in the human entorhinal cortex encode a grid-like map of emotion space](https://www.biorxiv.org/content/10.1101/2023.08.10.552884v1) — *bioRxiv* (in revision at *Cell*)
+- [Neurons in the human entorhinal cortex map abstract emotion space](https://www.biorxiv.org/content/10.1101/2023.08.10.552884v1) — *bioRxiv* (in revision at *Cell*)
 - [Positive affect modulates memory by regulating the influence of reward prediction errors](https://www.nature.com/articles/s44271-024-00106-4) — *Communications Psychology* (2024)
 
 ---

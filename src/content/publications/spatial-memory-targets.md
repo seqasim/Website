@@ -1,5 +1,5 @@
 ---
-title: "Single-neuron representations of spatial memory targets in humans"
+title: "Single-Neuron Representations of Spatial Targets in Humans"
 authors:
   - "Tsitsiklis, M."
   - "Miller, J."
@@ -21,4 +21,8 @@ featured: false
 tags:
   - "single neurons"
   - "spatial memory"
+keyFindings:
+  - "We recorded single neurons from neurosurgical patients playing Treasure Hunt, a virtual-reality game that requires remembering where objects are."
+  - "Many medial temporal lobe neurons changed their firing based on where the current navigation target was, rather than where the person was."
+  - "Other neurons tracked heading direction or trial timing, suggesting the human memory system flexibly represents faraway places as a task demands."
 ---

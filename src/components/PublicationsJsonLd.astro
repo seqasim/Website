@@ -12,6 +12,7 @@ interface Publication {
     year: number;
     link?: string;
     tags?: string[];
+    keyFindings?: string[];
   };
 }
 
@@ -56,6 +57,10 @@ const schemas = publications.map((pub) => {
 
   if (pub.data.tags && pub.data.tags.length > 0) {
     schema.keywords = pub.data.tags.join(", ");
+  }
+
+  if (pub.data.keyFindings && pub.data.keyFindings.length > 0) {
+    schema.abstract = pub.data.keyFindings.join(" ");
   }
 
   return schema;

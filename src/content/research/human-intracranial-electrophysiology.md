@@ -36,7 +36,7 @@ Intracranial recordings overcome these barriers. Research from patients with imp
 
 Decades of intracranial research have established several foundational findings:
 
-**Hippocampal theta oscillations** (3–8 Hz rhythmic activity) are associated with successful memory encoding and retrieval ([Rutishauser et al., 2010](https://doi.org/10.1016/j.neuron.2010.08.022)). The lab's work has shown that distinct high and low theta bands serve different memory functions ([Goyal, Miller, Qasim et al., 2020](https://www.nature.com/articles/s41467-020-16290-3)).
+**Hippocampal theta oscillations** (3–8 Hz rhythmic activity) are associated with successful memory encoding and retrieval ([Rutishauser et al., 2010](https://doi.org/10.1016/j.neuron.2010.08.022)). The lab's work has shown that distinct high and low theta bands serve different memory functions ([Goyal, Miller, Qasim et al., 2020](https://doi.org/10.1038/s41467-020-15670-6)).
 
 **Single neurons in the medial temporal lobe** respond selectively to specific people, places, and concepts ([Quiroga et al., 2005](https://doi.org/10.1038/nature03687)). Our research has extended these findings to show that entorhinal neurons modulate their spatial tuning during memory retrieval ([Qasim et al., 2019](https://www.nature.com/articles/s41593-019-0523-z)).
 
@@ -78,7 +78,7 @@ Electrode placement is determined by clinical needs, but commonly sampled region
 
 - [Phase precession in the human hippocampus and entorhinal cortex](https://www.cell.com/cell/fulltext/S0092-8674(21)00496-7) — *Cell* (2021)
 - [Memory retrieval modulates spatial tuning of single neurons in the human entorhinal cortex](https://www.nature.com/articles/s41593-019-0523-z) — *Nature Neuroscience* (2019)
-- [Functionally distinct high and low theta oscillations in the human hippocampus](https://www.nature.com/articles/s41467-020-16290-3) — *Nature Communications* (2020)
+- [Functionally distinct high and low theta oscillations in the human hippocampus](https://doi.org/10.1038/s41467-020-15670-6) — *Nature Communications* (2020)
 
 ---
 

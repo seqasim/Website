@@ -20,4 +20,8 @@ tags:
   - "cingulate"
   - "reinforcement learning"
   - "memory"
+keyFindings:
+  - "Neurosurgical patients with intracranial electrodes played a gambling game in which each reward came with a unique image, then immediately took a memory test."
+  - "Images paired with better-than-expected rewards were remembered better, and those reward signals came back in the anterior cingulate cortex when the images were recognized."
+  - "During successful recognition, the hippocampus re-expressed those cingulate signals, which suggests the brain's reward-learning computations also shape what we remember."
 ---

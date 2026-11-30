@@ -1,5 +1,5 @@
 ---
-title: "Coordinated prefrontal dynamics sustain task-state representations during learning"
+title: "Coordinated human prefrontal dynamics sustain task-state representations during learning"
 authors:
   - "Maher, C."
   - "Qasim, S.E."
@@ -15,4 +15,8 @@ featured: false
 tags:
   - "prefrontal cortex"
   - "learning"
+keyFindings:
+  - "Recording brain waves and single neurons in 22 patients, we asked how attention and reward learning interact in the prefrontal cortex."
+  - "The orbitofrontal and lateral prefrontal cortex both tracked expected rewards, but only the lateral prefrontal signals were shaped by attention."
+  - "Theta-rhythm coordination between these regions, timed differently in more and less attentive people, suggests how the brain learns in cluttered real-world settings."
 ---
