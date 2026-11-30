@@ -12,4 +12,8 @@ tags:
   - "phase precession"
   - "hippocampus"
   - "entorhinal cortex"
+keyFindings:
+  - "We recorded single neurons while people navigated a virtual environment and looked for phase precession, a timing code previously described in rodents."
+  - "Location-tuned neurons in the hippocampus and entorhinal cortex fired at progressively earlier points in the theta rhythm, and there was evidence of the same for goals."
+  - "Finding phase precession in humans suggests it may be a general way the brain represents sequences, both spatial and non-spatial."
 ---

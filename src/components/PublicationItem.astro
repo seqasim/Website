@@ -5,9 +5,10 @@ interface Props {
   journal: string;
   year: number;
   link?: string;
+  keyFindings?: string[];
 }
 
-const { title, authors, journal, year, link } = Astro.props;
+const { title, authors, journal, year, link, keyFindings = [] } = Astro.props;
 ---
 
 <article class="border-b border-border py-6 last:border-b-0">
@@ -26,4 +27,11 @@ const { title, authors, journal, year, link } = Astro.props;
   <p class="mt-1 text-sm text-muted">
     <em>{journal}</em>, {year}
   </p>
+  {keyFindings.length > 0 && (
+    <ul class="mt-3 space-y-1 text-sm text-muted/90 list-disc list-inside pl-1">
+      {keyFindings.map((finding) => (
+        <li class="leading-relaxed">{finding}</li>
+      ))}
+    </ul>
+  )}
 </article>

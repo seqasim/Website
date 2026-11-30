@@ -42,7 +42,7 @@ Theta rhythms (3–8 Hz oscillations) are prominent in the hippocampus during ac
 
 Work from our collaborators and lab has refined this picture:
 
-**Distinct theta bands serve different functions.** Recording across the hippocampal long axis, [Goyal, Miller, Qasim et al. (2020)](https://www.nature.com/articles/s41467-020-16290-3) demonstrated that high theta (~8 Hz) and low theta (~3 Hz) oscillations exhibit different anatomical distributions and cognitive correlates.
+**Distinct theta bands serve different functions.** Recording across the hippocampal long axis, [Goyal, Miller, Qasim et al. (2020)](https://doi.org/10.1038/s41467-020-15670-6) demonstrated that high theta (~8 Hz) and low theta (~3 Hz) oscillations exhibit different anatomical distributions and cognitive correlates.
 
 **Acetylcholine modulates theta dynamics.** Using recordings from patients with deep brain stimulators, researchers have shown that cholinergic input to the hippocampus shapes the temporal structure of memory-related theta ([Gedankien et al., 2023](https://www.nature.com/articles/s41467-023-41032-5)).
 
@@ -87,7 +87,7 @@ Local field potentials (LFPs) reflect the summed activity of many neurons. Singl
 ## Related Publications from the Lab
 
 - [Phase precession in the human hippocampus and entorhinal cortex](https://www.cell.com/cell/fulltext/S0092-8674(21)00496-7) — *Cell* (2021)
-- [Functionally distinct high and low theta oscillations in the human hippocampus](https://www.nature.com/articles/s41467-020-16290-3) — *Nature Communications* (2020)
+- [Functionally distinct high and low theta oscillations in the human hippocampus](https://doi.org/10.1038/s41467-020-15670-6) — *Nature Communications* (2020)
 - [Phase-tuned neuronal firing encodes human contextual representations for navigational goals](https://elifesciences.org/articles/32554) — *eLife* (2018)
 - [Evaluating place cell detection methods in rats and humans](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013488) — *PLOS Computational Biology* (2026)
 

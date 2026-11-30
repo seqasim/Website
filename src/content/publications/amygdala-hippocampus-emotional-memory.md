@@ -13,4 +13,8 @@ tags:
   - "amygdala"
   - "hippocampus"
   - "emotional memory"
+keyFindings:
+  - "Recording from 148 people with intracranial electrodes, we asked how the brain prioritizes emotional experiences for storage in memory."
+  - "Emotionally arousing items were remembered best, amygdala and hippocampal activity rose as they were stored, and stimulating the hippocampus selectively weakened those memories."
+  - "People with depression showed weaker emotional memory and weaker related activity, which points to this circuit as a possible target for future treatments."
 ---

@@ -44,6 +44,7 @@ const publications = defineCollection({
     link: z.string().url().optional(),
     featured: z.boolean().default(false),
     tags: z.array(z.string()).default([]),
+    keyFindings: z.array(z.string()).default([]),
   }),
 });
 
