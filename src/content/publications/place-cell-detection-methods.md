@@ -5,7 +5,7 @@ authors:
   - "Donoghue, T."
   - "Qasim, S.E."
   - "Jacobs, J."
-journal: "PLOS Computational Biology (in press)"
+journal: "PLOS Computational Biology"
 year: 2026
 link: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013488"
 featured: false
