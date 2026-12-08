@@ -64,7 +64,6 @@ Mike X Cohen's lecture series on the biophysics and analysis of electrophysiolog
 - [Processing intracranial data with MNE-Python](https://youtu.be/rP29hCxq-rs) (Liberty Hamilton, NeuroHackademy 2022, ~1 hr) — loading, preprocessing, and visualizing sEEG/ECoG data in MNE-Python
 - [Introduction to FieldTrip](https://youtu.be/eUVL_twWNdk) (Robert Oostenveld, ~1 hr) — introduction to EEG/MEG analysis and the FieldTrip toolbox
 - [FieldTrip ECoG/sEEG bootcamp materials](https://www.fieldtriptoolbox.org/workshop/davis2019/) — UC Davis 2019 workshop with lecture recordings on anatomical reconstruction, time-frequency analysis, and connectivity for iEEG
-- [WIRED 2024 MNE-Python iEEG tutorials](https://github.com/maansidesai/WIRED-2024-Paris) — Jupyter notebooks covering iEEG preprocessing, epoching, and electrode visualization
 - [MNE-Python sEEG tutorial (Hamilton Lab)](https://github.com/HamiltonLabUT/MNE-tutorial-sEEG) — WIRED 2024 workshop notebooks on sEEG preprocessing, epoching, and evoked responses using BIDS-formatted OpenNeuro datasets (ds004993, ds003688); includes slides
 - [Analysis of human ECoG and sEEG recordings (FieldTrip)](https://www.fieldtriptoolbox.org/tutorial/intracranial/human_ecog/) — Official FieldTrip tutorial covering the full iEEG pipeline: anatomical processing, electrode localization (CT-MRI coregistration, atlas labeling), preprocessing, re-referencing, and high-gamma analysis with cortical surface visualization (Stolk et al., 2018, Nature Protocols)
 
