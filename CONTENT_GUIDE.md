@@ -153,7 +153,16 @@ Chapter body in Markdown. Use headings, lists, and links freely.
 | `category` | Yes | Group label (e.g. Getting Started, Pedagogy & Literature) |
 | `order` | Yes | Sort order (lower = first) |
 | `icon` | No | Brain icon name (`learning`, `cognition`, `neural-network`, etc.) |
+| `draft` | No | Set to `true` to unpublish without deleting (default: false) |
 | Body | Yes | Full chapter (Markdown) |
+
+### Draft Resources
+
+To temporarily unpublish a resource chapter (e.g. for review or revision):
+
+1. Add `draft: true` to its frontmatter.
+2. The resource will be excluded from the hub, its page won't be generated, and it won't appear in the sitemap.
+3. To republish, set `draft: false` or remove the `draft` line entirely.
 
 **Campus & lab portal links** (GitHub, Amarel, CITI/IRB, BHI) live in the `labQuickLinks` array in `src/lib/site.ts` — edit that array to add or change hub links.
 

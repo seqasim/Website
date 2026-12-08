@@ -5,7 +5,9 @@ import { getCollection, render } from "astro:content";
 import { byOrder, withBase } from "../../lib/site";
 
 export async function getStaticPaths() {
-  const entries = (await getCollection("resources")).sort(byOrder);
+  const entries = (await getCollection("resources"))
+    .filter((entry) => !entry.data.draft)
+    .sort(byOrder);
   return entries.map((entry, index) => ({
     params: { slug: entry.id },
     props: {
