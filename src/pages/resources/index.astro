@@ -8,7 +8,9 @@ import { getCollection } from "astro:content";
 import { byOrder, labQuickLinks, withBase } from "../../lib/site";
 import type { IconName } from "../../lib/icons";
 
-const resources = (await getCollection("resources")).sort(byOrder);
+const resources = (await getCollection("resources"))
+  .filter((entry) => !entry.data.draft)
+  .sort(byOrder);
 ---
 
 <BaseLayout

@@ -99,6 +99,8 @@ const resources = defineCollection({
     summary: z.string(),
     category: z.string(),
     order: z.number().default(0),
+    /** When true, the resource is excluded from the site (index, detail page, sitemap). */
+    draft: z.boolean().default(false),
     icon: z
       .enum([
         "neuron",

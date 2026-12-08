@@ -4,6 +4,7 @@ summary: "Get set up with Rutgers systems, required trainings, building access, 
 category: "Getting Started"
 order: 1
 icon: "learning"
+draft: true
 ---
 
 Welcome to the Qasim Lab. Use this checklist during your first week. Ask Salman or a lab member if anything is unclear — we would rather over-explain than leave you stuck.
