@@ -152,6 +152,10 @@ Core papers, textbooks, and introductory lectures for onboarding and journal clu
 - [The Good Research Code Handbook](https://goodresearch.dev/index.html) (Patrick Mineault) — Organizing, testing, and maintaining reliable research code.
 - Cohen, M. X. (2014). [*Analyzing Neural Time Series Data: Theory and Practice*](https://mitpress.mit.edu/9780262019873/analyzing-neural-time-series-data/). MIT Press. — Textbook on EEG/MEG/LFP time-frequency analysis.
 
+### Fundamental neuroscience education
+
+- [MIT 9.13 The Human Brain (Spring 2019)](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-videos/) — Nancy Kanwisher's undergraduate course covering visual perception, face and object recognition, navigation, number cognition, language, music, and social cognition. Full lecture videos freely available on MIT OpenCourseWare.
+
 ### Educational videos: neural time series & EEG fundamentals
 
 Introductory lecture videos (Mike X Cohen) on the biophysics and analysis of electrophysiological recordings:
